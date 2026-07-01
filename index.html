@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vidriera — Selección curada</title>
+<meta name="description" content="Una selección curada de productos recomendados, con enlaces a Amazon.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#" class="brand">Vidriera<span>.</span></a>
+    <div class="search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="7"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+      <input type="text" id="search" placeholder="Buscar un producto...">
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <p class="hero-eyebrow">Selección curada · actualizada seguido</p>
+  <h1>Cosas que probé, uso o recomendaría de verdad.</h1>
+  <p>Nada de catálogos infinitos: cada producto de acá está porque alguien lo eligió a mano. Los enlaces llevan directo a Amazon.</p>
+</section>
+
+<nav class="filters" id="filters">
+  <!-- Los chips de categoría se generan automáticamente desde products.js -->
+</nav>
+
+<main class="grid-section">
+  <div class="grid" id="grid">
+    <!-- Las tarjetas de producto se generan automáticamente desde products.js -->
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-disclosure">
+      Como Afiliado de Amazon, gano por las compras que califican. Esto significa que si comprás algo a través de uno de estos enlaces, puedo recibir una pequeña comisión sin costo extra para vos.
+    </p>
+    <p class="footer-brand">Vidriera — hecho a mano, sin plantillas.</p>
+  </div>
+</footer>
+
+<script src="products.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
